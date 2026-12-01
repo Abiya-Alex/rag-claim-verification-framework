@@ -1,0 +1,22 @@
+{
+  "backend": "SQLite FTS5 BM25",
+  "body_weight": 1.0,
+  "built_at_utc": "2026-08-05T17:42:10.592190+00:00",
+  "contract_version": "retrieval_input_v1",
+  "corpus_version": "fever_wiki_june2017_v1",
+  "database_path": "/content/drive/MyDrive/MSc_Thesis_RAG_Verification/experiments/phase_14a/index/fever_bm25_fts5_v1.sqlite",
+  "database_sha256": "4fc035c0a3a4a602a81c24d9720cde9f2522f094390deb49880f0cffb6b0f640",
+  "database_size_bytes": 5923790848,
+  "duplicate_page_ids_after_nfc": 0,
+  "index_version": "fever_bm25_fts5_v1",
+  "indexed_unique_pages": 5416536,
+  "malformed_records": 1,
+  "phase": "14A",
+  "processed_source_records": 5416537,
+  "retrieval_unit": "wikipedia_page",
+  "sqlite_version": "3.37.2",
+  "status": "bm25_index_complete",
+  "title_weight": 5.0,
+  "tokenizer": "porter unicode61 remove_diacritics 2",
+  "wiki_root_fingerprint": "14d9c9b0058092ae4bec3c63d8d415397a2d80220f7f8a4be2b16ccbd8a2a467"
+}

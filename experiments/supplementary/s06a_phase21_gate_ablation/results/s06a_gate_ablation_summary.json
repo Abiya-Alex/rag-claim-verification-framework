@@ -1,0 +1,52 @@
+{
+  "analysis_claim": "post-hoc counterfactual analysis on the frozen retrospective non-independent Phase 21 trace",
+  "claims": 79,
+  "completed_at_utc": "2026-08-29T20:59:45.743951+00:00",
+  "configurations": [
+    {
+      "acceptance_risk": 0.058823529411764705,
+      "additional_accepted_vs_full": 0,
+      "additional_wrong_acceptances": 0,
+      "additional_wrong_over_additional": NaN,
+      "configuration": "full_gate_frozen",
+      "removed_gate": "none",
+      "total_accepted": 17,
+      "total_wrong_acceptances": 1
+    },
+    {
+      "acceptance_risk": 0.05555555555555555,
+      "additional_accepted_vs_full": 1,
+      "additional_wrong_acceptances": 0,
+      "additional_wrong_over_additional": 0.0,
+      "configuration": "no_sufficiency_gate",
+      "removed_gate": "sufficiency",
+      "total_accepted": 18,
+      "total_wrong_acceptances": 1
+    },
+    {
+      "acceptance_risk": 0.1,
+      "additional_accepted_vs_full": 3,
+      "additional_wrong_acceptances": 1,
+      "additional_wrong_over_additional": 0.3333333333333333,
+      "configuration": "no_conflict_gate",
+      "removed_gate": "conflict",
+      "total_accepted": 20,
+      "total_wrong_acceptances": 2
+    },
+    {
+      "acceptance_risk": 0.045454545454545456,
+      "additional_accepted_vs_full": 5,
+      "additional_wrong_acceptances": 0,
+      "additional_wrong_over_additional": 0.0,
+      "configuration": "no_calibration_gate_raw_argmax",
+      "removed_gate": "calibration/decisiveness",
+      "total_accepted": 22,
+      "total_wrong_acceptances": 1
+    }
+  ],
+  "independent_evaluation": false,
+  "no_rule_change_authorized": true,
+  "source_phase21b_trace_sha256": "a76c78c0ebf30fb01a777ad3bcb69fa1d5c8b22ba4299360b970519a25a4b5f8",
+  "source_phase21c_evaluated_sha256": "845721b5e66d3d8c6094f6faa02a246ccf46f4c62312bb032471c97e48ae3df1",
+  "status": "posthoc_counterfactual_phase21_gate_ablation_complete"
+}

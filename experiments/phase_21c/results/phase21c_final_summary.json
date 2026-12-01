@@ -1,0 +1,79 @@
+{
+  "acceptance_risk": {
+    "denominator": 17,
+    "insufficient_for_assurance_under_20": true,
+    "numerator": 1,
+    "rate": 0.058823529411764705,
+    "sparse_denominator_under_10": false,
+    "wilson95_high": 0.26982030637575405,
+    "wilson95_low": 0.010460400984997592
+  },
+  "all_gate_safety_violations_zero": true,
+  "claims": 79,
+  "completed_at_utc": "2026-08-29T20:11:28.079412+00:00",
+  "compounded_uncertainty_reported": true,
+  "coverage": {
+    "denominator": 79,
+    "insufficient_for_assurance_under_20": false,
+    "numerator": 21,
+    "rate": 0.26582278481012656,
+    "sparse_denominator_under_10": false,
+    "wilson95_high": 0.3724303550992005,
+    "wilson95_low": 0.1809333769412442
+  },
+  "evaluation_claim": "retrospective non-independent integration analysis; not independent generalisation evidence",
+  "false_accept_rate": {
+    "denominator": 39,
+    "insufficient_for_assurance_under_20": false,
+    "numerator": 1,
+    "rate": 0.02564102564102564,
+    "sparse_denominator_under_10": false,
+    "wilson95_high": 0.13180990169850076,
+    "wilson95_low": 0.004540703100990098
+  },
+  "gold_action_counts": {
+    "accept_supported": 40,
+    "reject_or_revise": 39
+  },
+  "incorrect_acceptances_in_outcome_audit": 1,
+  "macro_f1": 0.2491500067999456,
+  "next_phase": "Final consolidation, limitations, ablation interpretation, and dissertation reporting",
+  "no_post_outcome_rule_revision": true,
+  "outcome_audit_rows": 20,
+  "phase21c_version": "retrospective_non_independent_claim_decision_evaluation_v1",
+  "population_counts": {
+    "clean_reserve": 14,
+    "development": 40,
+    "spent_heldout": 25
+  },
+  "predicted_action_counts": {
+    "abstain": 58,
+    "accept_supported": 17,
+    "reject_or_revise": 4
+  },
+  "rejection_risk": {
+    "denominator": 4,
+    "insufficient_for_assurance_under_20": true,
+    "numerator": 0,
+    "rate": 0.0,
+    "sparse_denominator_under_10": true,
+    "wilson95_high": 0.4898908364545973,
+    "wilson95_low": 0.0
+  },
+  "researcher_id": "Abiya Alex",
+  "selective_accuracy": {
+    "denominator": 21,
+    "insufficient_for_assurance_under_20": false,
+    "numerator": 20,
+    "rate": 0.9523809523809523,
+    "sparse_denominator_under_10": false,
+    "wilson95_high": 0.9915440121901737,
+    "wilson95_low": 0.7733063992587743
+  },
+  "status": "retrospective_non_independent_claim_decision_evaluation_complete",
+  "three_action_accuracy": 0.25316455696202533,
+  "three_action_accuracy_wilson95": [
+    0.1702786366969179,
+    0.3589425943727401
+  ]
+}

@@ -1,0 +1,12 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+.env.*
+*.sqlite
+*.faiss
+*.pkl
+*.pt
+*.safetensors
+data/raw/
+data/indexes/

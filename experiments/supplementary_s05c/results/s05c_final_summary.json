@@ -1,0 +1,70 @@
+{
+  "status": "s05c_one_time_clean_reserve_evaluation_complete",
+  "s05c_version": "one_time_clean_reserve_evaluation_v1",
+  "completed_at_utc": "2026-08-28T09:18:09.876611+00:00",
+  "evaluation_population": "S05A blind sealed clean reserve",
+  "evaluation_once": true,
+  "reserve_size": 14,
+  "frozen_s05b_method_sha256": "298c37d6b4b61dc4d789b298800a17a132613f839ea4151697e154981801e35a",
+  "sealed_s05a_gold_sha256": "48ad07cddcb44aa2da5611af9e7d2a84286b26f3f5964b4d6c9b2df7c471c8aa",
+  "prediction_only_sha256_before_gold_access": "d385e0c93c3e6a54f2d41baded600d310b2f6cfa163649f371da44a7305efc08",
+  "operational_rule_used_unchanged": {
+    "entity_lexical_min": 1.0,
+    "entity_nli_min": 0.5,
+    "relation_nli_min": 0.6,
+    "qualifier_lexical_min": 0.5,
+    "full_decisive_min": 0.7,
+    "direct_agreements_min": 4.0,
+    "partial_full_min": 0.4
+  },
+  "metrics": {
+    "n": 14.0,
+    "correct": 11.0,
+    "accuracy": 0.7857142857142857,
+    "wilson_95_low": 0.524107694133997,
+    "wilson_95_high": 0.9242861328730683,
+    "observed_code_macro_f1": 0.7681159420289856,
+    "fixed_five_code_macro_f1_sensitivity": 0.3072463768115942,
+    "false_direct_n": 0.0,
+    "false_direct_denominator": 1.0,
+    "false_direct_rate": 0.0,
+    "false_sufficient_n": 0.0,
+    "false_sufficient_denominator": 0.0,
+    "false_sufficient_rate": NaN,
+    "direct_precision": 1.0,
+    "direct_recall": 0.7692307692307693,
+    "sufficiency_direct_gate_pass_n": 10.0,
+    "sufficiency_abstain_or_revise_n": 4.0
+  },
+  "observed_gold_support": {
+    "sufficient-direct": 13,
+    "sufficient-partial": 1
+  },
+  "observed_prediction_counts": {
+    "sufficient-direct": 10,
+    "sufficient-partial": 2,
+    "insufficient-weak": 2
+  },
+  "always_direct_baseline": {
+    "accuracy": 0.9285714285714286,
+    "observed_code_macro_f1": 0.4814814814814815
+  },
+  "interpretation": {
+    "exploratory_due_to_n14": true,
+    "class_imbalance_requires_baseline_and_class_metrics": true,
+    "false_sufficient_not_estimable_when_no_inadequate_gold_cases": true,
+    "no_post_reserve_tuning_permitted": true
+  },
+  "future_decision_contract": {
+    "planned_only_not_calibrated_here": true,
+    "accept_requires_all": [
+      "retrieval_relevant",
+      "calibrated_nli_decisive",
+      "not material_conflict",
+      "sufficiency_code == sufficient-direct"
+    ],
+    "calibrated_nli_decisive_definition_deferred_to": "Phase 20 calibration",
+    "sufficiency_output_not_independently_authoritative": true
+  },
+  "next_action": "Report results unchanged; do not revise S05B using these 14 outcomes."
+}

@@ -1,0 +1,235 @@
+{
+  "chunk_count": 22,
+  "chunks": [
+    {
+      "chunk_number": 1,
+      "end_rowid": 250000,
+      "path": "/content/drive/MyDrive/MSc_Thesis_RAG_Verification/experiments/phase_14b/index/chunks/dense_chunk_001.faiss",
+      "sha256": "0d39657bbf7ecaa148710515734ff5f4e09d71e4c987cfe6cc8298cca1232697",
+      "size_bytes": 17555508,
+      "start_rowid": 1,
+      "vector_count": 250000
+    },
+    {
+      "chunk_number": 2,
+      "end_rowid": 500000,
+      "path": "/content/drive/MyDrive/MSc_Thesis_RAG_Verification/experiments/phase_14b/index/chunks/dense_chunk_002.faiss",
+      "sha256": "7b4155eeda77673b68c5c5477e8fad8361f855c0ca1aee441ff81c422014fb66",
+      "size_bytes": 17555508,
+      "start_rowid": 250001,
+      "vector_count": 250000
+    },
+    {
+      "chunk_number": 3,
+      "end_rowid": 750000,
+      "path": "/content/drive/MyDrive/MSc_Thesis_RAG_Verification/experiments/phase_14b/index/chunks/dense_chunk_003.faiss",
+      "sha256": "10b346fa9dea46358077e434de3fde92eb0d4f053575f465a53ad9e0cdc25e69",
+      "size_bytes": 17555508,
+      "start_rowid": 500001,
+      "vector_count": 250000
+    },
+    {
+      "chunk_number": 4,
+      "end_rowid": 1000000,
+      "path": "/content/drive/MyDrive/MSc_Thesis_RAG_Verification/experiments/phase_14b/index/chunks/dense_chunk_004.faiss",
+      "sha256": "338e95512971b62b24fe44b0da7558941e7328241150bc5805a991d7e6f8e9f8",
+      "size_bytes": 17555508,
+      "start_rowid": 750001,
+      "vector_count": 250000
+    },
+    {
+      "chunk_number": 5,
+      "end_rowid": 1250000,
+      "path": "/content/drive/MyDrive/MSc_Thesis_RAG_Verification/experiments/phase_14b/index/chunks/dense_chunk_005.faiss",
+      "sha256": "3b98925a6b5a3be6591d7af5bd6d8bfe835b62fdf871eaf7fb10804c13dd6dd0",
+      "size_bytes": 17555508,
+      "start_rowid": 1000001,
+      "vector_count": 250000
+    },
+    {
+      "chunk_number": 6,
+      "end_rowid": 1500000,
+      "path": "/content/drive/MyDrive/MSc_Thesis_RAG_Verification/experiments/phase_14b/index/chunks/dense_chunk_006.faiss",
+      "sha256": "adaeb08655da3bf159fc56ca7085c50c406e4bce4b3e4af2ce2bc92dc9821244",
+      "size_bytes": 17555508,
+      "start_rowid": 1250001,
+      "vector_count": 250000
+    },
+    {
+      "chunk_number": 7,
+      "end_rowid": 1750000,
+      "path": "/content/drive/MyDrive/MSc_Thesis_RAG_Verification/experiments/phase_14b/index/chunks/dense_chunk_007.faiss",
+      "sha256": "b306e57c2ada321f37981002349efbc25de3c57e804db44942fb7f72e7a06e0f",
+      "size_bytes": 17555508,
+      "start_rowid": 1500001,
+      "vector_count": 250000
+    },
+    {
+      "chunk_number": 8,
+      "end_rowid": 2000000,
+      "path": "/content/drive/MyDrive/MSc_Thesis_RAG_Verification/experiments/phase_14b/index/chunks/dense_chunk_008.faiss",
+      "sha256": "1a85265bedb10a426d5c22af4d7287efff34493cabda427f240f94328787bfb9",
+      "size_bytes": 17555508,
+      "start_rowid": 1750001,
+      "vector_count": 250000
+    },
+    {
+      "chunk_number": 9,
+      "end_rowid": 2250000,
+      "path": "/content/drive/MyDrive/MSc_Thesis_RAG_Verification/experiments/phase_14b/index/chunks/dense_chunk_009.faiss",
+      "sha256": "ba512b22ef04370b36abde21b03e40a654ca9af47c6b5e50c2c538d80dbd4f0d",
+      "size_bytes": 17555508,
+      "start_rowid": 2000001,
+      "vector_count": 250000
+    },
+    {
+      "chunk_number": 10,
+      "end_rowid": 2500000,
+      "path": "/content/drive/MyDrive/MSc_Thesis_RAG_Verification/experiments/phase_14b/index/chunks/dense_chunk_010.faiss",
+      "sha256": "218feef67ad5cb76a7d0171c1979d546b85d1108b9ddd5df7da1369392684f7a",
+      "size_bytes": 17555508,
+      "start_rowid": 2250001,
+      "vector_count": 250000
+    },
+    {
+      "chunk_number": 11,
+      "end_rowid": 2750000,
+      "path": "/content/drive/MyDrive/MSc_Thesis_RAG_Verification/experiments/phase_14b/index/chunks/dense_chunk_011.faiss",
+      "sha256": "2628140b2cbd7e342b7cc7d82b3479bd87bde087c4e98d527a8219dfa6da12a1",
+      "size_bytes": 17555508,
+      "start_rowid": 2500001,
+      "vector_count": 250000
+    },
+    {
+      "chunk_number": 12,
+      "end_rowid": 3000000,
+      "path": "/content/drive/MyDrive/MSc_Thesis_RAG_Verification/experiments/phase_14b/index/chunks/dense_chunk_012.faiss",
+      "sha256": "1cf89f7ca574881b3a5626b5d5fe86f87296460bcb46a9a7f754d93575796471",
+      "size_bytes": 17555508,
+      "start_rowid": 2750001,
+      "vector_count": 250000
+    },
+    {
+      "chunk_number": 13,
+      "end_rowid": 3250000,
+      "path": "/content/drive/MyDrive/MSc_Thesis_RAG_Verification/experiments/phase_14b/index/chunks/dense_chunk_013.faiss",
+      "sha256": "2d972e3e6bb8d2a85718613e814cf7904931d1692a8054e18daa04f04cbef6d8",
+      "size_bytes": 17555508,
+      "start_rowid": 3000001,
+      "vector_count": 250000
+    },
+    {
+      "chunk_number": 14,
+      "end_rowid": 3500000,
+      "path": "/content/drive/MyDrive/MSc_Thesis_RAG_Verification/experiments/phase_14b/index/chunks/dense_chunk_014.faiss",
+      "sha256": "6101ae196859f19aaa6a5f436535574ed934b48943304216685bf5219a513dde",
+      "size_bytes": 17555508,
+      "start_rowid": 3250001,
+      "vector_count": 250000
+    },
+    {
+      "chunk_number": 15,
+      "end_rowid": 3750000,
+      "path": "/content/drive/MyDrive/MSc_Thesis_RAG_Verification/experiments/phase_14b/index/chunks/dense_chunk_015.faiss",
+      "sha256": "e4df0c9f53c18755a7758b626c3c388fec3552313ca4fb06c90958f03197f582",
+      "size_bytes": 17555508,
+      "start_rowid": 3500001,
+      "vector_count": 250000
+    },
+    {
+      "chunk_number": 16,
+      "end_rowid": 4000000,
+      "path": "/content/drive/MyDrive/MSc_Thesis_RAG_Verification/experiments/phase_14b/index/chunks/dense_chunk_016.faiss",
+      "sha256": "f17754129d677e77b296def18f60b53aba6f73d1ae6b9308ed8af94781b43e8f",
+      "size_bytes": 17555508,
+      "start_rowid": 3750001,
+      "vector_count": 250000
+    },
+    {
+      "chunk_number": 17,
+      "end_rowid": 4250000,
+      "path": "/content/drive/MyDrive/MSc_Thesis_RAG_Verification/experiments/phase_14b/index/chunks/dense_chunk_017.faiss",
+      "sha256": "6ab0f7a4895b3e4d97ca8b313967722254121c0fcb496a5a2172af8422338c89",
+      "size_bytes": 17555508,
+      "start_rowid": 4000001,
+      "vector_count": 250000
+    },
+    {
+      "chunk_number": 18,
+      "end_rowid": 4500000,
+      "path": "/content/drive/MyDrive/MSc_Thesis_RAG_Verification/experiments/phase_14b/index/chunks/dense_chunk_018.faiss",
+      "sha256": "382fb6c87e163a1b03a4d5108e0166ec66ea72173d21e313a169ec2332d7d4d7",
+      "size_bytes": 17555508,
+      "start_rowid": 4250001,
+      "vector_count": 250000
+    },
+    {
+      "chunk_number": 19,
+      "end_rowid": 4750000,
+      "path": "/content/drive/MyDrive/MSc_Thesis_RAG_Verification/experiments/phase_14b/index/chunks/dense_chunk_019.faiss",
+      "sha256": "a23e5a57614a619d9cf20ecb2bed63110462c0fe6e820f3a13425b3e07cc06cc",
+      "size_bytes": 17555508,
+      "start_rowid": 4500001,
+      "vector_count": 250000
+    },
+    {
+      "chunk_number": 20,
+      "end_rowid": 5000000,
+      "path": "/content/drive/MyDrive/MSc_Thesis_RAG_Verification/experiments/phase_14b/index/chunks/dense_chunk_020.faiss",
+      "sha256": "3b7b1efaba5da9dad18685e020ab7d6037a38f935d56a2b9738a0dd1dc8bb7d2",
+      "size_bytes": 17555508,
+      "start_rowid": 4750001,
+      "vector_count": 250000
+    },
+    {
+      "chunk_number": 21,
+      "end_rowid": 5250000,
+      "path": "/content/drive/MyDrive/MSc_Thesis_RAG_Verification/experiments/phase_14b/index/chunks/dense_chunk_021.faiss",
+      "sha256": "1fc231fecbf09522fc53307c144407de6396b3c3758db93d3c836bcc2d166318",
+      "size_bytes": 17555508,
+      "start_rowid": 5000001,
+      "vector_count": 250000
+    },
+    {
+      "chunk_number": 22,
+      "end_rowid": 5416536,
+      "path": "/content/drive/MyDrive/MSc_Thesis_RAG_Verification/experiments/phase_14b/index/chunks/dense_chunk_022.faiss",
+      "sha256": "23e7f6ab77bfe600a0984ad12b59378357e99fc9e08d389048e8e227701ef7ae",
+      "size_bytes": 12881524,
+      "start_rowid": 5250001,
+      "vector_count": 166536
+    }
+  ],
+  "completed_at_utc": "2026-08-11T15:58:37.826611+00:00",
+  "configuration": {
+    "chunk_size": 250000,
+    "corpus_database_sha256": "4fc035c0a3a4a602a81c24d9720cde9f2522f094390deb49880f0cffb6b0f640",
+    "document_max_characters_before_tokenisation": 2000,
+    "document_representation": "decoded title plus leading page body",
+    "embedding_dimension": 384,
+    "faiss_index": "IndexIVFPQ",
+    "faiss_nlist": 2048,
+    "faiss_nprobe": 128,
+    "faiss_pq_bits": 8,
+    "faiss_pq_m": 48,
+    "model_max_sequence_length": 256,
+    "model_name": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1",
+    "model_revision": "ad23f1358d73b57653c0f04232b0e1431c2d6729",
+    "normalisation": "L2 unit normalisation",
+    "random_seed": 20260806,
+    "resolved_model_revision": "ad23f1358d73b57653c0f04232b0e1431c2d6729",
+    "similarity": "inner product equivalent to cosine",
+    "training_sample_size": 100000
+  },
+  "configuration_hash": "6a39afd8897b7bffaff7cfcf9328bcc570c6e2d3cb22f5b2f384fa257b9ecb46",
+  "corpus_page_count": 5416536,
+  "index_version": "fever_dense_minilm_ivfpq_v1",
+  "phase": "14B",
+  "status": "dense_full_corpus_index_complete",
+  "total_dense_vectors": 5416536,
+  "trained_template": {
+    "path": "/content/drive/MyDrive/MSc_Thesis_RAG_Verification/experiments/phase_14b/index/phase14b_ivfpq_trained_template.faiss",
+    "sha256": "1c1a523f204cbdef25d4293e37d96a32f2ff3501242b1bc22f9e286cc3f04a88",
+    "size_bytes": 3539124
+  }
+}

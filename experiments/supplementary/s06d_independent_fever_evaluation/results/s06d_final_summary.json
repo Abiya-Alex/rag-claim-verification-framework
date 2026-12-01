@@ -1,0 +1,114 @@
+{
+  "abstention_rate": {
+    "denominator": 30,
+    "insufficient_for_assurance_under_20": false,
+    "numerator": 19,
+    "rate": 0.6333333333333333,
+    "sparse_denominator_under_10": false,
+    "wilson95_high": 0.7812607919389929,
+    "wilson95_low": 0.4551356365479487
+  },
+  "acceptance_risk": {
+    "denominator": 6,
+    "insufficient_for_assurance_under_20": true,
+    "numerator": 0,
+    "rate": 0.0,
+    "sparse_denominator_under_10": true,
+    "wilson95_high": 0.3903342879021653,
+    "wilson95_low": 2.7755575615628914e-17
+  },
+  "claims": 30,
+  "completed_at_utc": "2026-08-31T09:11:56.449199+00:00",
+  "compounded_uncertainty_reported": true,
+  "correct_resolution_rate": {
+    "denominator": 30,
+    "insufficient_for_assurance_under_20": false,
+    "numerator": 11,
+    "rate": 0.36666666666666664,
+    "sparse_denominator_under_10": false,
+    "wilson95_high": 0.5448643634520511,
+    "wilson95_low": 0.21873920806100708
+  },
+  "coverage": {
+    "denominator": 30,
+    "insufficient_for_assurance_under_20": false,
+    "numerator": 11,
+    "rate": 0.36666666666666664,
+    "sparse_denominator_under_10": false,
+    "wilson95_high": 0.5448643634520511,
+    "wilson95_low": 0.21873920806100708
+  },
+  "evaluation_claim": "one-time independent gold-blind end-to-end FEVER evaluation; small balanced n=30 confirmation",
+  "false_accept_rate": {
+    "denominator": 15,
+    "insufficient_for_assurance_under_20": true,
+    "numerator": 0,
+    "rate": 0.0,
+    "sparse_denominator_under_10": false,
+    "wilson95_high": 0.20388330103584862,
+    "wilson95_low": 0.0
+  },
+  "false_decisive_rate": {
+    "denominator": 30,
+    "insufficient_for_assurance_under_20": false,
+    "numerator": 0,
+    "rate": 0.0,
+    "sparse_denominator_under_10": false,
+    "wilson95_high": 0.11351339317396876,
+    "wilson95_low": 0.0
+  },
+  "false_reject_rate": {
+    "denominator": 15,
+    "insufficient_for_assurance_under_20": true,
+    "numerator": 0,
+    "rate": 0.0,
+    "sparse_denominator_under_10": false,
+    "wilson95_high": 0.20388330103584862,
+    "wilson95_low": 0.0
+  },
+  "gold_counts": {
+    "REFUTES": 15,
+    "SUPPORTS": 15
+  },
+  "incorrect_acceptances": 0,
+  "incorrect_rejections": 0,
+  "next_phase": "Phase 22A final integrity and results consolidation",
+  "outcome_audit_rows": 12,
+  "phase": "S06D",
+  "post_outcome_tuning_performed": false,
+  "predicted_action_counts": {
+    "abstain": 19,
+    "accept_supported": 6,
+    "reject_or_revise": 5
+  },
+  "rejection_risk": {
+    "denominator": 5,
+    "insufficient_for_assurance_under_20": true,
+    "numerator": 0,
+    "rate": 0.0,
+    "sparse_denominator_under_10": true,
+    "wilson95_high": 0.43448246478317476,
+    "wilson95_low": 0.0
+  },
+  "s06d_version": "independent_fever_end_to_end_evaluation_v1",
+  "selective_accuracy": {
+    "denominator": 11,
+    "insufficient_for_assurance_under_20": true,
+    "numerator": 11,
+    "rate": 1.0,
+    "sparse_denominator_under_10": false,
+    "wilson95_high": 1.0,
+    "wilson95_low": 0.7411670330319684
+  },
+  "status": "independent_fever_end_to_end_evaluation_complete",
+  "three_action_accuracy": {
+    "denominator": 30,
+    "insufficient_for_assurance_under_20": false,
+    "metric": "three_action_accuracy",
+    "numerator": 11,
+    "rate": 0.36666666666666664,
+    "sparse_denominator_under_10": false,
+    "wilson95_high": 0.5448643634520511,
+    "wilson95_low": 0.21873920806100708
+  }
+}

@@ -1,0 +1,4 @@
+configuration_a,configuration_b,a_correct_b_wrong,a_wrong_b_correct,discordant_pairs,mcnemar_exact_p
+B0_unverified_pass_through,B1_sentence_level_nli,9,6,15,0.6072387695312499
+B0_unverified_pass_through,P_proposed_claim_level,9,5,14,0.4239501953125
+B1_sentence_level_nli,P_proposed_claim_level,1,0,1,1.0

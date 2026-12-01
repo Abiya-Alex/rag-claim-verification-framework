@@ -1,0 +1,51 @@
+{
+  "completed_at_utc": "2026-08-26T20:50:35.105752+00:00",
+  "development_metrics": {
+    "accuracy": 0.475,
+    "accuracy_wilson_95_high": 0.6250263789330753,
+    "accuracy_wilson_95_low": 0.329354701126789,
+    "correct": 19,
+    "fixed_five_warning": "Sensitivity metric; sparse or absent gold classes contribute zero F1.",
+    "macro_f1_fixed_five_codes_sensitivity": 0.18377192982456142,
+    "macro_f1_observed_gold_codes": 0.30628654970760233,
+    "n": 40,
+    "observed_gold_codes": "sufficient-direct|sufficient-partial|insufficient-weak",
+    "population": "development"
+  },
+  "development_size": 40,
+  "heldout_gold_distribution": {
+    "insufficient-weak": 5,
+    "retrieval-failure": 1,
+    "sufficient-direct": 18,
+    "sufficient-partial": 1
+  },
+  "heldout_metrics": {
+    "accuracy": 0.48,
+    "accuracy_wilson_95_high": 0.6650148304964322,
+    "accuracy_wilson_95_low": 0.30031285954112974,
+    "correct": 12,
+    "fixed_five_warning": "Sensitivity metric; sparse or absent gold classes contribute zero F1.",
+    "macro_f1_fixed_five_codes_sensitivity": 0.1411764705882353,
+    "macro_f1_observed_gold_codes": 0.17647058823529413,
+    "n": 25,
+    "observed_gold_codes": "sufficient-direct|sufficient-partial|insufficient-weak|retrieval-failure",
+    "population": "heldout"
+  },
+  "heldout_not_used_for_rule_revision": true,
+  "heldout_prediction_distribution": {
+    "insufficient-conflicting": 1,
+    "sufficient-direct": 16,
+    "sufficient-partial": 8
+  },
+  "heldout_size": 25,
+  "macro_f1_policy": "Observed-gold-code macro-F1 is primary; fixed-five-code macro-F1 is sparse-class sensitivity only.",
+  "new_semantic_exclusions": 0,
+  "next_phase": "19C conflict detection and conflict-specific evaluation",
+  "phase19b_version": "evidence_sufficiency_layer_v1",
+  "primary_nli_source": "frozen Phase 18C outputs carried through Phase 19A",
+  "researcher_id": "Abiya Alex",
+  "rule_configuration_sha256": "26e2e20046a9d0f49d16509936c48c7f2f11de16d27c634ce341d59fee254f52",
+  "secondary_model_used": false,
+  "status": "evidence_sufficiency_layer_complete",
+  "upstream_phase": "19A"
+}

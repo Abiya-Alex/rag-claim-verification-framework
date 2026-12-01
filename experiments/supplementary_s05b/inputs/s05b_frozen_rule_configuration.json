@@ -1,0 +1,35 @@
+{
+  "s05b_version": "nli_semantic_sufficiency_refinement_v1",
+  "model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+  "resolved_revision": "6f5cf0a2b59cabb106aca4c287eed12e357e90eb",
+  "input_direction": {
+    "premise": "evidence_text",
+    "hypothesis": "targeted_sub_hypothesis"
+  },
+  "max_sequence_length": 512,
+  "confidence_calibrated": false,
+  "operational_rule": {
+    "entity_lexical_min": 1.0,
+    "entity_nli_min": 0.5,
+    "relation_nli_min": 0.6,
+    "qualifier_lexical_min": 0.5,
+    "full_decisive_min": 0.7,
+    "direct_agreements_min": 4.0,
+    "partial_full_min": 0.4
+  },
+  "selection_population": "Phase 19A development only, n=40",
+  "selection_objective": "maximum observed-code macro-F1; then lower false-direct rate; then accuracy; then direct recall",
+  "development_result": {
+    "accuracy": 0.625,
+    "macro_f1_observed": 0.6207729468599034,
+    "false_direct_rate": 0.23076923076923078,
+    "direct_recall": 0.5925925925925926
+  },
+  "absent_development_classes": [
+    "insufficient-conflicting",
+    "retrieval-failure"
+  ],
+  "conflict_output_authority": "none; Phase 19C flag remains separate review_or_abstain signal",
+  "reserve_or_heldout_accessed": false,
+  "s05c_evaluation_permitted_only_after_this_freeze": true
+}

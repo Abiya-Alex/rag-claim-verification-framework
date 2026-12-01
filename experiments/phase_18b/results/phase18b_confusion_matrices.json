@@ -1,0 +1,74 @@
+{
+  "gold_evidence": {
+    "labels": [
+      "entailment",
+      "contradiction",
+      "neutral"
+    ],
+    "matrix": [
+      [
+        39,
+        0,
+        0
+      ],
+      [
+        0,
+        30,
+        9
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "mnli_benchmark": {
+    "labels": [
+      "entailment",
+      "contradiction",
+      "neutral"
+    ],
+    "matrix": [
+      [
+        87,
+        2,
+        11
+      ],
+      [
+        3,
+        92,
+        5
+      ],
+      [
+        5,
+        3,
+        92
+      ]
+    ]
+  },
+  "retrieved_evidence": {
+    "labels": [
+      "entailment",
+      "contradiction",
+      "neutral"
+    ],
+    "matrix": [
+      [
+        16,
+        0,
+        0
+      ],
+      [
+        0,
+        8,
+        7
+      ],
+      [
+        2,
+        5,
+        12
+      ]
+    ]
+  }
+}

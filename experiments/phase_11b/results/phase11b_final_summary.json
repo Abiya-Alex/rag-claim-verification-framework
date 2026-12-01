@@ -1,0 +1,86 @@
+{
+  "phase": "11B",
+  "phase_name": "Frozen E03 Validation500 Sample100 Execution and Final Evaluation",
+  "status": "completed_e03_retained_as_final_cdm",
+  "experiment_id": "E03_Validation500_Sample100",
+  "dataset_id": "Validation500_Sample100",
+  "researcher_id": "Abiya Alex",
+  "researcher_review_confirmed": true,
+  "automatic_evaluation": {
+    "phase": "11B",
+    "experiment_id": "E03_Validation500_Sample100",
+    "dataset_id": "Validation500_Sample100",
+    "total_examples": 100,
+    "confidence_interval_method": "Wilson score interval, 95%",
+    "processing_success": {
+      "successes": 100,
+      "total": 100,
+      "rate_percent": 100.0,
+      "wilson_95_lower_percent": 96.3,
+      "wilson_95_upper_percent": 100.0
+    },
+    "claim_count_exact_match": {
+      "successes": 92,
+      "total": 100,
+      "rate_percent": 92.0,
+      "wilson_95_lower_percent": 85.0,
+      "wilson_95_upper_percent": 95.89
+    },
+    "unit_type_exact_match": {
+      "successes": 92,
+      "total": 100,
+      "rate_percent": 92.0,
+      "wilson_95_lower_percent": 85.0,
+      "wilson_95_upper_percent": 95.89
+    },
+    "decomposition_status_exact_match": {
+      "successes": 92,
+      "total": 100,
+      "rate_percent": 92.0,
+      "wilson_95_lower_percent": 85.0,
+      "wilson_95_upper_percent": 95.89
+    },
+    "normalised_claim_list_exact_match": {
+      "successes": 84,
+      "total": 100,
+      "rate_percent": 84.0,
+      "wilson_95_lower_percent": 75.58,
+      "wilson_95_upper_percent": 89.9
+    },
+    "resolved_spans": 94,
+    "unresolved_spans": 1,
+    "span_resolution_rate_percent": 98.95,
+    "guardrail_changed_examples": 0,
+    "run_configuration_fingerprint": "1c7825764fcd483850f50750e9e61ac89f0b0648197a6aa4086040d423e0ab6b"
+  },
+  "manual_evaluation": {
+    "total_examples": 100,
+    "accept": 86,
+    "revise": 14,
+    "reject": 0,
+    "manual_acceptance": {
+      "successes": 86,
+      "total": 100,
+      "rate_percent": 86.0,
+      "wilson_95_lower_percent": 77.86,
+      "wilson_95_upper_percent": 91.47
+    },
+    "manual_review_complete": true,
+    "guardrail_changed_examples": 0,
+    "ablation_review_complete": true
+  },
+  "guardrail_ablation": {
+    "corrected": 0,
+    "partially_corrected": 0,
+    "neutral": 0,
+    "regression": 0
+  },
+  "acceptance_threshold_percent": 85.0,
+  "acceptance_threshold_met": true,
+  "critical_systematic_error_present": false,
+  "final_e03_decision": "retain_E03_final",
+  "final_decision_rationale": "The researcher reviewed all 100 held-out Validation500 Sample100 examples. E03 achieved 86 Accept, 14 Revise, and 0 Reject decisions, giving an 86% manual acceptance rate with a Wilson 95% confidence interval of 77.86% to 91.47%. The point estimate exceeded the pre-registered 85% threshold. Residual errors included six factuality-classification omissions, two under-decomposition errors, three linguistic-normalisation errors, one qualifier-loss error, and two meaning or reference-resolution errors. These residual errors are documented limitations but are not judged to constitute a critical systematic failure. E03 is therefore retained as the final claim-decomposition module, and further CDM development stops with no E04.",
+  "confidence_interval_method": "Wilson score interval, 95%",
+  "development_stopping_rule": "CDM development stops after this single held-out evaluation. No E04 is permitted, regardless of outcome.",
+  "completed_at_utc": "2026-08-03T18:56:35.531718+00:00"
+}

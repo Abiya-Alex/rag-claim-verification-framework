@@ -1,0 +1,77 @@
+{
+  "calibration": {
+    "application": "softmax(log(clipped_full_probability_vector)/temperature)",
+    "argmax_label_must_not_change": true,
+    "decisive_threshold": 0.9,
+    "margin_used": false,
+    "method": "temperature_scaling",
+    "temperature": 1.3905948911928023
+  },
+  "conflict_boundary": {
+    "raw_divergence_interpretation": "review_or_abstain only; never automatically assert material conflict",
+    "validated_material_conflict_detector_available": false
+  },
+  "gate_order": [
+    "missing_or_invalid_upstream_input",
+    "retrieval_failure_or_not_relevant",
+    "raw_cross_passage_divergence_review_flag",
+    "sufficiency_not_sufficient_direct",
+    "calibrated_nli_not_decisive",
+    "calibrated_nli_label"
+  ],
+  "implementation_phase": "Phase 21B only after this contract is frozen",
+  "multi_claim_document_rule": "document-level acceptance is outside Phase 21A; no document is accepted merely because one claim passes",
+  "rules": [
+    {
+      "decision": "abstain",
+      "reason_code": "ABSTAIN_MISSING_INPUT",
+      "when": "missing_or_invalid_upstream_input"
+    },
+    {
+      "decision": "abstain",
+      "reason_code": "ABSTAIN_RETRIEVAL_FAILURE",
+      "when": "not retrieval_relevant OR retrieval_failure_detected"
+    },
+    {
+      "decision": "abstain_review",
+      "reason_code": "ABSTAIN_CONFLICT_REVIEW",
+      "when": "raw_cross_passage_divergence_review_flag"
+    },
+    {
+      "decision": "abstain_or_revise",
+      "reason_code": "ABSTAIN_INSUFFICIENT_EVIDENCE",
+      "when": "sufficiency_code != sufficient-direct"
+    },
+    {
+      "decision": "abstain",
+      "reason_code": "ABSTAIN_LOW_NLI_CONFIDENCE",
+      "when": "calibrated_max_probability < 0.90"
+    },
+    {
+      "decision": "accept_supported",
+      "reason_code": "ACCEPT_SUPPORTED_DIRECT",
+      "when": "calibrated_nli_label == entailment"
+    },
+    {
+      "decision": "reject_or_revise",
+      "reason_code": "REJECT_CONTRADICTED_DIRECT",
+      "when": "calibrated_nli_label == contradiction"
+    },
+    {
+      "decision": "abstain",
+      "reason_code": "ABSTAIN_NEUTRAL",
+      "when": "calibrated_nli_label == neutral"
+    }
+  ],
+  "safety_invariants": [
+    "retrieval failure can never accept",
+    "raw conflict divergence can never accept",
+    "non-direct sufficiency can never accept",
+    "low-confidence NLI can never accept or decisively reject",
+    "neutral can never accept",
+    "calibration alone is never authoritative",
+    "component confidence values are never multiplied into a system confidence"
+  ],
+  "unit_of_decision": "atomic claim",
+  "version": "phase21_claim_decision_contract_v1"
+}

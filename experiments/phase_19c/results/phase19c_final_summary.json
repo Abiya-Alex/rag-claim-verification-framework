@@ -1,0 +1,34 @@
+{
+  "status": "conflict_detector_not_estimable_no_positive_cases",
+  "phase19c_version": "cross_passage_conflict_evaluation_v1",
+  "completed_at_utc": "2026-08-27T15:55:41.936284+00:00",
+  "development": {
+    "n": 40,
+    "gold_positive": 0,
+    "flag_positive": 4,
+    "tp": 0,
+    "fp": 4,
+    "tn": 36,
+    "fn": 0,
+    "accuracy": 0.9,
+    "precision": 0.0,
+    "recall": null,
+    "specificity": 0.9
+  },
+  "heldout": {
+    "n": 25,
+    "gold_positive": 0,
+    "flag_positive": 3,
+    "tp": 0,
+    "fp": 3,
+    "tn": 22,
+    "fn": 0,
+    "accuracy": 0.88,
+    "precision": 0.0,
+    "recall": null,
+    "specificity": 0.88
+  },
+  "interpretation": "Raw NLI label divergence produced false-positive candidates and no material-conflict positives were available to estimate sensitivity or tune a detector.",
+  "integration_rule": "Treat raw divergence as review_or_abstain only; do not assert material conflict automatically.",
+  "heldout_not_used_for_rule_revision": true
+}

@@ -1,0 +1,99 @@
+{
+  "phase": "12B",
+  "phase_name": "Frozen E03 HotpotQA Stress25 Execution and Evaluation",
+  "status": "completed_stress_test_with_documented_limitation",
+  "experiment_id": "E03_HotpotQA_Stress25",
+  "dataset_id": "HotpotQA_Stress25",
+  "sample_size": 25,
+  "automatic_evaluation": {
+    "phase": "12B",
+    "experiment_id": "E03_HotpotQA_Stress25",
+    "dataset_id": "HotpotQA_Stress25",
+    "total_examples": 25,
+    "confidence_interval_method": "Wilson score interval, 95%",
+    "processing_success": {
+      "successes": 24,
+      "total": 25,
+      "rate_percent": 96.0,
+      "wilson_95_lower_percent": 80.46,
+      "wilson_95_upper_percent": 99.29
+    },
+    "claim_count_exact_match": {
+      "successes": 6,
+      "total": 25,
+      "rate_percent": 24.0,
+      "wilson_95_lower_percent": 11.5,
+      "wilson_95_upper_percent": 43.43
+    },
+    "unit_type_exact_match": {
+      "successes": 24,
+      "total": 25,
+      "rate_percent": 96.0,
+      "wilson_95_lower_percent": 80.46,
+      "wilson_95_upper_percent": 99.29
+    },
+    "decomposition_status_exact_match": {
+      "successes": 5,
+      "total": 25,
+      "rate_percent": 20.0,
+      "wilson_95_lower_percent": 8.86,
+      "wilson_95_upper_percent": 39.13
+    },
+    "normalised_claim_list_exact_match": {
+      "successes": 2,
+      "total": 25,
+      "rate_percent": 8.0,
+      "wilson_95_lower_percent": 2.22,
+      "wilson_95_upper_percent": 24.97
+    },
+    "resolved_spans": 65,
+    "unresolved_spans": 3,
+    "span_resolution_rate_percent": 95.59,
+    "guardrail_changed_examples": 0,
+    "run_configuration_fingerprint": "a9092adca7b02f3228001d90938feeba7f7390dbee1c26c62e1606ba04c97d04"
+  },
+  "manual_evaluation": {
+    "total_examples": 25,
+    "accept": 3,
+    "revise": 21,
+    "reject": 1,
+    "manual_acceptance": {
+      "successes": 3,
+      "total": 25,
+      "rate_percent": 12.0,
+      "wilson_95_lower_percent": 4.17,
+      "wilson_95_upper_percent": 29.96
+    },
+    "manual_review_complete": true,
+    "guardrail_changed_examples": 0,
+    "ablation_review_complete": true
+  },
+  "guardrail_ablation": {
+    "changed_examples": 0,
+    "outcomes": {
+      "corrected": 0,
+      "partially_corrected": 0,
+      "neutral": 0,
+      "regression": 0
+    }
+  },
+  "descriptive_benchmark_percent": 85.0,
+  "benchmark_met": false,
+  "manual_acceptance_wilson_95": {
+    "successes": 3,
+    "total": 25,
+    "rate_percent": 12.0,
+    "wilson_95_lower_percent": 4.17,
+    "wilson_95_upper_percent": 29.96
+  },
+  "critical_systematic_error_present": true,
+  "stress_test_interpretation": "stress_test_below_benchmark_documented_limitation",
+  "interpretation_rationale": "Frozen E03 did not meet the predefined 85% descriptive benchmark on HotpotQA Stress25. Researcher review produced 3 Accept, 21 Revise, and 1 Reject decisions, giving a 12.0% manual acceptance rate with a Wilson 95% confidence interval of 4.17% to 29.96%. The dominant failure patterns were information coverage, under-decomposition, and reference resolution, together with one persistent source-unit processing failure. No deterministic guardrail fired. This result is documented as a cross-dataset generalisation limitation; E03 remains frozen and no E04 is developed.",
+  "selected_module": "E03",
+  "module_decision_unchanged": true,
+  "development_status": "closed_no_E04",
+  "scope": "Cross-dataset HotpotQA stress test; descriptive robustness evidence, not another model-selection or development cycle.",
+  "researcher_id": "Abiya Alex",
+  "researcher_review_confirmed": true,
+  "completed_at_utc": "2026-08-05T07:59:06.482874+00:00"
+}
